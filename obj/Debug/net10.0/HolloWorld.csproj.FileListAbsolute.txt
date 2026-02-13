@@ -1,0 +1,14 @@
+C:\Users\kingez\HolloWorld\bin\Debug\net10.0\HolloWorld.exe
+C:\Users\kingez\HolloWorld\bin\Debug\net10.0\HolloWorld.deps.json
+C:\Users\kingez\HolloWorld\bin\Debug\net10.0\HolloWorld.runtimeconfig.json
+C:\Users\kingez\HolloWorld\bin\Debug\net10.0\HolloWorld.dll
+C:\Users\kingez\HolloWorld\bin\Debug\net10.0\HolloWorld.pdb
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.AssemblyInfoInputs.cache
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.AssemblyInfo.cs
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.csproj.CoreCompileInputs.cache
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.dll
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\refint\HolloWorld.dll
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.pdb
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.genruntimeconfig.cache
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\ref\HolloWorld.dll
