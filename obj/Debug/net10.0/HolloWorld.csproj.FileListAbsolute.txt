@@ -12,3 +12,4 @@ C:\Users\kingez\HolloWorld\obj\Debug\net10.0\refint\HolloWorld.dll
 C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.pdb
 C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.genruntimeconfig.cache
 C:\Users\kingez\HolloWorld\obj\Debug\net10.0\ref\HolloWorld.dll
+C:\Users\kingez\HolloWorld\obj\Debug\net10.0\HolloWorld.sourcelink.json

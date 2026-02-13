@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HolloWorld")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d9aa13787adfb0c4313ba4174706f56f3d04a13")]
 [assembly: System.Reflection.AssemblyProductAttribute("HolloWorld")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HolloWorld")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
