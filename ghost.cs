@@ -1,4 +1,6 @@
 using System;
+using System.Linq;
+using System.Collections.Generic;
 
 namespace Ghosts
 {
@@ -25,5 +27,17 @@ namespace Ghosts
             Console.WriteLine(isFriendly);
         }
 
+    }
+    class GhostFriends
+    {
+        public static void Friends()
+        {
+            string friends = "Spooky, Boo, Casper";
+            Console.WriteLine(friends);
+            List<string> friendList = friends.Split(',').ToList();
+            foreach (string friend in friendList)            {
+                Console.WriteLine(friend);
+            }
+        }
     }
 }

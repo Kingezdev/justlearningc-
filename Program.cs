@@ -13,6 +13,8 @@ namespace Profile
             Ghosts.Body.DrawGhost();
             Console.WriteLine("The Ghost Profile:");
             Ghosts.GhostProfile.Profile();
+            Console.WriteLine("The Ghost Friends:");
+            Ghosts.GhostFriends.Friends();
         }
     }
 }
